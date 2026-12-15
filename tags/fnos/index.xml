@@ -1,2 +1,14 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>FnOS on RBoy Blog</title><link>https://rboyy.github.io/tags/fnos/</link><description>Recent content in FnOS on RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Tue, 02 Jun 2026 23:30:00 +0800</lastBuildDate><atom:link href="https://rboyy.github.io/tags/fnos/index.xml" rel="self" type="application/rss+xml"/><item><title>「FnOS」用AI写了一个非智能UPS看门狗</title><link>https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</link><pubDate>Tue, 02 Jun 2026 23:30:00 +0800</pubDate><guid>https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</guid><description>一直用的百元非智能ups，之前用黑群晖，用别人做好的非智能UPS 应用。
-换到飞牛之后发现没有这种应用，虽然手动添加脚本也能达到同样的效果，有ai工具了干脆生成一个，花点token而已。</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>FnOS | RBoy Blog</title><link>https://rboyy.github.io/tags/fnos/</link><description>FnOS · RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Tue, 02 Jun 2026 23:30:00 +0800</lastBuildDate><atom:link href="https://rboyy.github.io/tags/fnos/index.xml" rel="self" type="application/rss+xml"/><item><title>「FnOS」用AI写了一个非智能UPS看门狗</title><link>https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</link><guid isPermaLink="true">https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</guid><pubDate>Tue, 02 Jun 2026 23:30:00 +0800</pubDate><description>描述</description><category>FnOS</category><category>UPS</category><content:encoded><![CDATA[<p>一直用的百元非智能ups，之前用黑群晖，用别人做好的非智能UPS 应用。
+换到飞牛之后发现没有这种应用，虽然手动添加脚本也能达到同样的效果，有ai工具了干脆生成一个，花点token而已。
+上传即安装，Python实现，零外部依赖，有GUI用起来方便一点</p>
+<p>最开始的HP 800G3TWR （现在已经换成800G3dm小主机了） 图片拍摄于2024年11月15日
+
+<img class="inline-image" src="https://rboyy.github.io/media/remote/7f7562361ce1b33fbcbaa94fcc4b4532.png" alt="" width="1707" height="1280" loading="lazy" decoding="async"></p>
+<p>飞牛的小问题还是有不少的，但是不影响他还是非常好用的，基本不需要折腾 ，开箱即用，希望飞牛OS越来越完善吧。</p>
+<p>下载安装地址：<a href="https://github.com/rboyy/fnos_ups" rel="external">https://github.com/rboyy/fnos_ups</a></p>
+<h2 id="参考文献">参考文献
+</h2><ul>
+<li><a href="https://club.fnnas.com/forum.php?mod=viewthread&amp;tid=27600" rel="external">《# 自己动手，丰衣足食，使用非智能UPS，停电时实现飞牛NAS自动关机。》</a></li>
+<li><a href="https://club.fnnas.com/forum.php?mod=viewthread&amp;tid=14656" rel="external">《开发非智能交互UPS自动关机套件》</a></li>
+</ul>
+]]></content:encoded></item></channel></rss>

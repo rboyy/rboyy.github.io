@@ -1,58 +1,116 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>X86 on RBoy Blog</title><link>https://rboyy.github.io/tags/x86/</link><description>Recent content in X86 on RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Mon, 18 Mar 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://rboyy.github.io/tags/x86/index.xml" rel="self" type="application/rss+xml"/><item><title>RBoy的折腾日记01 - 装了一台hp品牌机黑群晖</title><link>https://rboyy.github.io/posts/rboy%E7%9A%84%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B001---%E8%A3%85%E4%BA%86%E4%B8%80%E5%8F%B0hp-elitedesk-800-g3-twr%E5%93%81%E7%89%8C%E6%9C%BA%E9%BB%91%E7%BE%A4%E6%99%96/</link><pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate><guid>https://rboyy.github.io/posts/rboy%E7%9A%84%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B001---%E8%A3%85%E4%BA%86%E4%B8%80%E5%8F%B0hp-elitedesk-800-g3-twr%E5%93%81%E7%89%8C%E6%9C%BA%E9%BB%91%E7%BE%A4%E6%99%96/</guid><description>&lt;p&gt;上一台NAS还是蜗牛星际 自从咸鱼出掉之后发现自己还是需要一台24小时运行的设备`&lt;/p&gt;
-&lt;h2 id="hp-elitedesk-800-g3-twr准系统"&gt;HP EliteDesk 800 G3 TWR准系统&lt;/h2&gt;
-&lt;p&gt;需要注意 TWR是500瓦电源版本 如果不需要大电源可以买180瓦电源版本 还能节约30左右软妹币。 由于这台小机器拓展性我觉得还行 后续可以插特斯拉半高计算卡玩AI 就入了500瓦版本，500瓦是金牌电源，180瓦好像是银牌，功耗都很低 差不了多少的。&lt;/p&gt;
-&lt;h2 id="1配置信息-都是闲鱼收购价格"&gt;1.配置信息 都是闲鱼收购价格&lt;/h2&gt;
-&lt;table&gt;
-	&lt;thead&gt;
-			&lt;tr&gt;
-					&lt;th&gt;准系统&lt;/th&gt;
-					&lt;th&gt;HP EliteDesk 800 G3 TWR准系统&lt;/th&gt;
-					&lt;th&gt;270元&lt;/th&gt;
-			&lt;/tr&gt;
-	&lt;/thead&gt;
-	&lt;tbody&gt;
-			&lt;tr&gt;
-					&lt;td&gt;CPU&lt;/td&gt;
-					&lt;td&gt;G4600 咸鱼成色差&lt;/td&gt;
-					&lt;td&gt;50元&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;内存&lt;/td&gt;
-					&lt;td&gt;金百达2666 （8G*2）&lt;/td&gt;
-					&lt;td&gt;125元&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-					&lt;td&gt;总价&lt;/td&gt;
-					&lt;td&gt;&lt;/td&gt;
-					&lt;td&gt;445元&lt;/td&gt;
-			&lt;/tr&gt;
-	&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h2 id="2目前正在运行的一些服务"&gt;2.目前正在运行的一些服务&lt;/h2&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/%e5%be%ae%e4%bf%a1%e6%88%aa%e5%9b%be_20240317234222.77db90sv47.jpg" alt="微信截图_20240317234222" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;h2 id="3系统负载-与-内存占用"&gt;3.系统负载 与 内存占用&lt;/h2&gt;
-&lt;p&gt;由于开了几个windows虚拟机 这颗G4600 双核心四线程显得有些吃力，买这颗U主要看重他低至50元的价格与UHD630这颗核显 用来给黑群晖的照片转码以及EMBY 4K播放。&lt;/p&gt;
-&lt;p&gt;关于Linux系统负载长期超过1 有没有问题我也不太明白，这博客系统好像没有评论功能，暂时搁置这个问题。&lt;/p&gt;
-&lt;p&gt;16G的内存占用80%主要还是开了两个windows虚拟机4G*2 一个openwet 2G，群晖这虚拟机好像不支持动态内存，设置多少就直接划分走了，不过够用，对于这颗u压力也是到位了。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/%e5%be%ae%e4%bf%a1%e6%88%aa%e5%9b%be_20240317234754.4ckn38hdo9.jpg" alt="微信截图_20240317234754" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;h2 id="04功耗"&gt;04.功耗&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;空载+一个西数500G ssd 仅仅10多瓦，这就是品牌机的调度吗，功耗低的不敢置信。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240301201738.jpg_compressed.es9mkgdbw.jpg" alt="IMG20240301201738" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;日常功耗 开了以上那些服务 日常30瓦 峰值40-50瓦的样子，所以每天就大概三四毛钱的样子，简直超值！&lt;/strong&gt;&lt;/p&gt;
-&lt;h2 id="05拍了一些图片"&gt;05.拍了一些图片&lt;/h2&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/wx_camera_1709301574540.1lbkv6eb4q.jpg" alt="wx_camera_1709301574540" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240301202114.92pw1nskio.jpg" alt="IMG20240301202114" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240302020542.67x7vvddql.jpg" alt="IMG20240302020542" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/%e5%be%ae%e4%bf%a1%e6%88%aa%e5%9b%be_20240318000429.ltvpjq2j.jpg" alt="微信截图_20240318000429" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240306160157.3razgy8f6w.jpg" alt="IMG20240306160157" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://testingcf.jsdelivr.net/gh/rboyy/picx-images-hosting@master/IMG20240306161838.17554b8gkd.jpg" alt="IMG20240306161838" loading="lazy" decoding="async"&gt;
-&lt;/p&gt;
-&lt;p&gt;Ps:惠普这硬盘螺丝真的挺贵的，多买便宜，少买的话只能淘宝5块钱包邮4个3.5寸硬盘螺丝 且与2.5寸不通用，由于我2.5寸硬盘较多 我直接用纳米胶粘在机箱内部了。&lt;/p&gt;</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>X86 | RBoy Blog</title><link>https://rboyy.github.io/tags/x86/</link><description>X86 · RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Mon, 18 Mar 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://rboyy.github.io/tags/x86/index.xml" rel="self" type="application/rss+xml"/><item><title>RBoy的折腾日记01 - 装了一台hp品牌机黑群晖</title><link>https://rboyy.github.io/posts/rboy%E7%9A%84%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B001---%E8%A3%85%E4%BA%86%E4%B8%80%E5%8F%B0hp-elitedesk-800-g3-twr%E5%93%81%E7%89%8C%E6%9C%BA%E9%BB%91%E7%BE%A4%E6%99%96/</link><guid isPermaLink="true">https://rboyy.github.io/posts/rboy%E7%9A%84%E6%8A%98%E8%85%BE%E6%97%A5%E8%AE%B001---%E8%A3%85%E4%BA%86%E4%B8%80%E5%8F%B0hp-elitedesk-800-g3-twr%E5%93%81%E7%89%8C%E6%9C%BA%E9%BB%91%E7%BE%A4%E6%99%96/</guid><pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate><description>描述</description><category>X86</category><category>Nas</category><category>飞牛os</category><content:encoded><![CDATA[<p>上一台NAS还是蜗牛星际 自从咸鱼出掉之后发现自己还是需要一台24小时运行的设备`</p>
+<h2 id="hp-elitedesk-800-g3-twr准系统">HP EliteDesk 800 G3 TWR准系统
+</h2><p>需要注意 TWR是500瓦电源版本 如果不需要大电源可以买180瓦电源版本 还能节约30左右软妹币。 由于这台小机器拓展性我觉得还行 后续可以插特斯拉半高计算卡玩AI 就入了500瓦版本，500瓦是金牌电源，180瓦好像是银牌，功耗都很低 差不了多少的。</p>
+<h2 id="1配置信息-都是闲鱼收购价格">1.配置信息 都是闲鱼收购价格
+</h2><table>
+	<thead>
+			<tr>
+					<th>准系统</th>
+					<th>HP EliteDesk 800 G3 TWR准系统</th>
+					<th>270元</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>CPU</td>
+					<td>G4600 咸鱼成色差</td>
+					<td>50元</td>
+			</tr>
+			<tr>
+					<td>内存</td>
+					<td>金百达2666 （8G*2）</td>
+					<td>125元</td>
+			</tr>
+			<tr>
+					<td>总价</td>
+					<td></td>
+					<td>445元</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="2目前正在运行的一些服务">2.目前正在运行的一些服务
+</h2>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/ecd0804c4825bdd257ac30f610b417e9.jpg">
+<img src="https://rboyy.github.io/media/remote/ecd0804c4825bdd257ac30f610b417e9.jpg" alt="微信截图_20240317234222" width="2011" height="989"
+  loading="lazy" decoding="async"></a>
+</figure><h2 id="3系统负载-与-内存占用">3.系统负载 与 内存占用
+</h2><p>由于开了几个windows虚拟机 这颗G4600 双核心四线程显得有些吃力，买这颗U主要看重他低至50元的价格与UHD630这颗核显 用来给黑群晖的照片转码以及EMBY 4K播放。</p>
+<p>关于Linux系统负载长期超过1 有没有问题我也不太明白，这博客系统好像没有评论功能，暂时搁置这个问题。</p>
+<p>16G的内存占用80%主要还是开了两个windows虚拟机4G*2 一个openwet 2G，群晖这虚拟机好像不支持动态内存，设置多少就直接划分走了，不过够用，对于这颗u压力也是到位了。</p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/ec0c9de84b372dba893cb4efe5535103.jpg">
+<img src="https://rboyy.github.io/media/remote/ec0c9de84b372dba893cb4efe5535103.jpg" alt="微信截图_20240317234754" width="2560" height="1230"
+  loading="lazy" decoding="async"></a>
+</figure><h2 id="04功耗">04.功耗
+</h2><p><strong>空载+一个西数500G ssd 仅仅10多瓦，这就是品牌机的调度吗，功耗低的不敢置信。</strong></p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/78ed83e5e21b157eec9e09d9265d32a0.jpg">
+<img src="https://rboyy.github.io/media/remote/78ed83e5e21b157eec9e09d9265d32a0.jpg" alt="IMG20240301201738" width="1707" height="1280"
+  loading="lazy" decoding="async"></a>
+</figure><p><strong>日常功耗 开了以上那些服务 日常30瓦 峰值40-50瓦的样子，所以每天就大概三四毛钱的样子，简直超值！</strong></p>
+<h2 id="05拍了一些图片">05.拍了一些图片
+</h2>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/6e1b790abb79c3d889b259cfcd382af2.jpg">
+<img src="https://rboyy.github.io/media/remote/6e1b790abb79c3d889b259cfcd382af2.jpg" alt="wx_camera_1709301574540" width="1920" height="1080"
+  loading="lazy" decoding="async"></a>
+</figure>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/88ec5f0532d1e19ce537a6b84ad1ff91.jpg">
+<img src="https://rboyy.github.io/media/remote/88ec5f0532d1e19ce537a6b84ad1ff91.jpg" alt="IMG20240301202114" width="4096" height="3072"
+  loading="lazy" decoding="async"></a>
+</figure>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/6b3e6f69e0bc27d94cb77d319f448933.jpg">
+<img src="https://rboyy.github.io/media/remote/6b3e6f69e0bc27d94cb77d319f448933.jpg" alt="IMG20240302020542" width="3072" height="4096"
+  loading="lazy" decoding="async"></a>
+</figure>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/bc735547f3628e6f03590152e5d4df96.jpg">
+<img src="https://rboyy.github.io/media/remote/bc735547f3628e6f03590152e5d4df96.jpg" alt="微信截图_20240318000429" width="1724" height="1069"
+  loading="lazy" decoding="async"></a>
+</figure>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/1bdd524874a008d2da14d15f18bfa269.jpg">
+<img src="https://rboyy.github.io/media/remote/1bdd524874a008d2da14d15f18bfa269.jpg" alt="IMG20240306160157" width="3072" height="4096"
+  loading="lazy" decoding="async"></a>
+</figure>
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/3172f693213bf1d13c24aa124b3e3618.jpg">
+<img src="https://rboyy.github.io/media/remote/3172f693213bf1d13c24aa124b3e3618.jpg" alt="IMG20240306161838" width="3072" height="4096"
+  loading="lazy" decoding="async"></a>
+</figure><p>Ps:惠普这硬盘螺丝真的挺贵的，多买便宜，少买的话只能淘宝5块钱包邮4个3.5寸硬盘螺丝 且与2.5寸不通用，由于我2.5寸硬盘较多 我直接用纳米胶粘在机箱内部了。</p>
+<h2 id="bilibli视频">BiliBli视频
+</h2><iframe src="//player.bilibili.com/player.html?aid=1301927282&bvid=BV1Cu4m1M78a&cid=1473202150&p=1"> </iframe>
+<p><strong>欢迎投币！！！ 感谢！</strong></p>
+]]></content:encoded></item></channel></rss>

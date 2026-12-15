@@ -1,1 +1,20 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Windows on RBoy Blog</title><link>https://rboyy.github.io/tags/windows/</link><description>Recent content in Windows on RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Sat, 30 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://rboyy.github.io/tags/windows/index.xml" rel="self" type="application/rss+xml"/><item><title>非智能UPS windows自动关机脚本</title><link>https://rboyy.github.io/posts/%E9%9D%9E%E6%99%BA%E8%83%BDups_windows%E8%87%AA%E5%8A%A8%E5%85%B3%E6%9C%BA%E8%84%9A%E6%9C%AC/</link><pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate><guid>https://rboyy.github.io/posts/%E9%9D%9E%E6%99%BA%E8%83%BDups_windows%E8%87%AA%E5%8A%A8%E5%85%B3%E6%9C%BA%E8%84%9A%E6%9C%AC/</guid><description>摘要</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Windows | RBoy Blog</title><link>https://rboyy.github.io/tags/windows/</link><description>Windows · RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Sat, 30 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://rboyy.github.io/tags/windows/index.xml" rel="self" type="application/rss+xml"/><item><title>非智能UPS windows自动关机脚本</title><link>https://rboyy.github.io/posts/%E9%9D%9E%E6%99%BA%E8%83%BDups_windows%E8%87%AA%E5%8A%A8%E5%85%B3%E6%9C%BA%E8%84%9A%E6%9C%AC/</link><guid isPermaLink="true">https://rboyy.github.io/posts/%E9%9D%9E%E6%99%BA%E8%83%BDups_windows%E8%87%AA%E5%8A%A8%E5%85%B3%E6%9C%BA%E8%84%9A%E6%9C%AC/</guid><pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate><description>解决非智能ups断电关机的问题</description><category>Windows</category><content:encoded><![CDATA[<p>因为路由器也插在UPS上，我用家里的小爱音箱Pro作为目标ip，记得去路由器后台设置静态DHCP，防止小爱的IP乱变。
+e
+REM应该是注释，可以ping两个设备，我就ping一个吧，第二个不动（默认注释掉了）</p>
+<p>操作步骤看这三张图片，最后把执行程序选到修改好的脚本上就行了
+
+<img class="inline-image" src="https://rboyy.github.io/media/remote/11e1de1ff7798aa3fd3f4c606b5ddefd.jpg" alt="" width="1024" height="768" loading="lazy" decoding="async">
+
+<img class="inline-image" src="https://rboyy.github.io/media/remote/5ffcef96e7a570cfbd053cc6b679f2e9.jpg" alt="" width="1024" height="768" loading="lazy" decoding="async"></p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/a96911dfb50c7b9822b21865d626adba.jpg">
+<img src="https://rboyy.github.io/media/remote/a96911dfb50c7b9822b21865d626adba.jpg" alt="" width="1024" height="768"
+  loading="lazy" decoding="async"></a>
+</figure><h2 id="参考文献">参考文献
+</h2><p>[- <a href="https://gist.github.com/chenshaoju/ebbf7542ffaa8afc776a90f50959cf35" rel="external">参考文献 1</a>](<a href="https://gist.github.com/chenshaoju/ebbf7542ffaa8afc776a90f50959cf35" rel="external">https://gist.github.com/chenshaoju/ebbf7542ffaa8afc776a90f50959cf35</a>)</p>
+<p><a href="https://x.com/chenshaoju/status/973109556640333825/photo/3" rel="external">https://x.com/chenshaoju/status/973109556640333825/photo/3</a></p>
+]]></content:encoded></item></channel></rss>

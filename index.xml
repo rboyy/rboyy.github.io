@@ -1,4 +1,20 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>RBoy Blog</title><link>https://rboyy.github.io/</link><description>瑞Boy的个人Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Tue, 02 Jun 2026 23:30:00 +0800</lastBuildDate><atom:link href="https://rboyy.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>「FnOS」用AI写了一个非智能UPS看门狗</title><link>https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</link><guid isPermaLink="true">https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</guid><pubDate>Tue, 02 Jun 2026 23:30:00 +0800</pubDate><description>描述</description><category>FnOS</category><category>UPS</category><content:encoded><![CDATA[<p>一直用的百元非智能ups，之前用黑群晖，用别人做好的非智能UPS 应用。
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>RBoy Blog</title><link>https://rboyy.github.io/</link><description>瑞Boy的个人Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://rboyy.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>AI 眼中的我：一份用户画像</title><link>https://rboyy.github.io/posts/ai-user-profile/</link><guid isPermaLink="true">https://rboyy.github.io/posts/ai-user-profile/</guid><pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate><description>我的本地 AI 助理给我写了一份用户画像，比自我介绍诚实多了</description><category>AI</category><category>思考</category><content:encoded><![CDATA[<p>我让本地 AI 助理 Mino 整理长期记忆时，发现它那儿有一份给我自己写的「用户画像」。看完觉得挺有意思——比我自己写的自我介绍诚实，也具体。</p>
+<h2 id="这份画像是哪来的">这份画像是哪来的
+</h2><p>不是问卷，也不是我填的表。它是我和 AI 在日常对话里一点点攒下来的，2026-12-17 从另一个 AI 工具（Qoder CN）的长期记忆里挑出有用的部分，精简后迁进 Mino 的记忆里。</p>
+<p>原文件就一个 markdown，放在工作区 <code>.claude/rules/</code> 下，每次新对话开头自动加载。所以它写得越准，AI 越不用我重复交代。涉及住址、账号之类的隐私，公开前已隐去。</p>
+<h2 id="里面大概写了什么">里面大概写了什么
+</h2><ul>
+<li><strong>我是谁</strong>：极简主义者；不是开发者，但自己运维家里一台 NAS，也爱折腾手机刷机。</li>
+<li><strong>怎么跟我说话</strong>：中文短句、一次一问；别把简单的东西解释得又长又绕。</li>
+<li><strong>我讨厌什么</strong>：含糊的结论、夸大的说法；说错了就直接认。</li>
+<li><strong>怎么做事</strong>：能命令行/脚本做的就直接做，别教我一层层点设置；问「有哪些方法」＝只要建议别动手。</li>
+<li><strong>生活上的偏好</strong>：不喜欢为了图方便装一堆第三方小工具，占资源；要装就挑中文界面。</li>
+</ul>
+<h2 id="为什么觉得有意思">为什么觉得有意思
+</h2><p>以前写自我介绍，总忍不住往「积极、热爱生活」那个方向写，写出来都差不多。AI 写的这个不客气：它记的是我真正反复纠正过它的事——「少用 OCR」「说的数字先实测」「我没说的别动」。这些才是我的实际样子。</p>
+<p>另外它有个我很喜欢的用法：<strong>每次新会话自动带上</strong>。不用再解释我是谁、我要什么，直接聊正事。这大概是 AI 时代最划算的自我介绍——写一次，一直生效。</p>
+<p>原版介绍我留在 <a href="https://rboyy.github.io/about/">关于我</a> 了，这一篇就当加注。</p>
+]]></content:encoded></item><item><title>「FnOS」用AI写了一个非智能UPS看门狗</title><link>https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</link><guid isPermaLink="true">https://rboyy.github.io/posts/fnos%E7%94%A8ai%E5%86%99%E4%BA%86%E4%B8%80%E4%B8%AA%E9%A3%9E%E7%89%9B%E9%9D%9E%E6%99%BA%E8%83%BDups%E7%9C%8B%E9%97%A8%E7%8B%97/</guid><pubDate>Tue, 02 Jun 2026 23:30:00 +0800</pubDate><description>描述</description><category>FnOS</category><category>UPS</category><content:encoded><![CDATA[<p>一直用的百元非智能ups，之前用黑群晖，用别人做好的非智能UPS 应用。
 换到飞牛之后发现没有这种应用，虽然手动添加脚本也能达到同样的效果，有ai工具了干脆生成一个，花点token而已。
 上传即安装，Python实现，零外部依赖，有GUI用起来方便一点</p>
 <p>最开始的HP 800G3TWR （现在已经换成800G3dm小主机了） 图片拍摄于2024年11月15日

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" fill="none">
+  <title>晴日扬帆</title>
+  <defs>
+    <linearGradient id="sky" x2=".05" y2="1">
+      <stop stop-color="#4383ea"/><stop offset=".53" stop-color="#98d5f7"/><stop offset=".73" stop-color="#f1eee0"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".1" y2="1">
+      <stop stop-color="#1c7abb"/><stop offset=".38" stop-color="#137cc6"/><stop offset="1" stop-color="#14367d"/>
+    </linearGradient>
+    <linearGradient id="cloth" x2="1" y2=".15">
+      <stop stop-color="#f7d69a"/><stop offset=".27" stop-color="#fff5d6"/><stop offset=".54" stop-color="#fffcf3"/><stop offset="1" stop-color="#fff1c7"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="360" height="270" fill="url(#sky)"/>
+  <path d="M0 40Q21 31 35 44Q42 29 61 32Q68 18 88 22Q113 8 136 32Q153 30 156 43Q166 40 168 49Q210 52 218 62L0 61Z" fill="#fff9eb"/>
+  <path d="M0 41q32-4 44 9 18-16 42-5 16-11 31 1 9-3 16 4l32 6-64 1 14 7L0 68" fill="#cedaf3"/>
+  <path d="M-2 83c31 1 32-16 54-9 12-19 31-21 48-6 14-4 22-3 31 6 9-3 20-1 23 6l39 6H-2Zm359-44q-31-1-41 17-23-3-32 15l-25 7 30 2-19 9 92 2V39Z" fill="#fff5df"/>
+  <path d="M359 68q-24-3-31 10-10-3-18 6l-16 2 71 3" fill="#c6dded"/>
+  <path d="M12 95h86m20 4h20m149-4h46m-90 28h26M62 108h15" stroke="#fff9e9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0 155l31-8 20 1 19-5 24 5 33 3 32 12 201-1v19H0Z" fill="#86b0d1"/>
+  <path d="M0 148l23-3 31 10 17 1 27 10 20 1 10 4 92 2 51-9 18-1 14-6 23-5 34-13v39H0Z" fill="#366995"/>
+  <path d="M0 160l27-2 22 3 33 7 19 1 16 5H0Zm360-10-27 7-7 5-25 4-17 6h76Z" fill="#204b80"/>
+  <path d="M0 173h360v97H0z" fill="url(#water)"/>
+  <path d="M0 180l57 3 48-6 78-2-38 7 131-7 84 8v13l-52 2-119 13 35-15-114 5 24-8-86 1-48-2z" fill="#4db7d1"/>
+  <path d="M0 205q69 10 113 2l-37 10 53 1-14 3-88 6 34 3L0 237zm360-1-67-3-52 12 51-1-17 6 36-4-55 16 104-9z" fill="#2a93c5"/>
+  <path d="M0 253q31-10 54-10l-28 8 82-12-33 9 51-3-19 8 70-11-19 11 50-6 77-12-34 12 109-9v32H0z" fill="#173870"/>
+  <path d="M10 186h39m-21 9 21-2m24-10h45m-23 3h46m-26 6h13m-85 17 46-4m-74 6h15m203-29h74m-10 6h25m-48 13 27 1m12-16h28m-35 8 50 1M40 230l38-6m-22 24 53-10m172-7 35-5m12-1 27-5m-167 41 45-9" stroke="#acf0ef" stroke-width="2.8" stroke-linecap="round"/>
+  <g stroke="#183d68" stroke-width="2.7" stroke-linecap="round">
+    <path d="M232 44q10-1 17 8 3-11 15-13m-6 21q8-2 12 4 4-8 13-9M143 112q-8-3-12 2-2-6-9-7"/>
+  </g>
+  <g>
+    <path d="M206 47v152m-70-4 70-143 44 140" stroke="#163357" stroke-width="2"/>
+    <path d="M201 61Q149 129 138 183l63-4Z" fill="url(#cloth)"/>
+    <path d="M191 95q-21 55-32 86l-21 2q15-53 53-88" fill="#f3c885" opacity=".57"/>
+    <path d="M209 64q40 63 64 120-37-6-63-12Z" fill="#fff7e3"/>
+    <path d="M210 64q41 65 63 120l-18-7q-6-35-45-113" fill="#ef8057"/>
+    <path d="M207 46l-26-5 8 7-6 4 24 1Z" fill="#ed4f3b"/>
+    <path d="M201 182h-66m38 12 5-8h32l13 9" stroke="#153354" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M130 192l96 2 51-4q-19 21-45 22l-77-2q-14-1-25-18" fill="#182f5a"/>
+    <path d="M130 192q53 5 147-2l-6 6q-62 10-135 3Z" fill="#fff2ca"/>
+    <path d="M143 205q45 6 111 0l-9 6-92-1z" fill="#fa7455"/>
+    <path d="M90 214l33-7 23 1 8 3 33 1-14 5 65-4 17-6 21 1-22 5 18 3-90 6 4-4-48 2 7-6z" fill="#fff5d9"/>
+    <path d="M151 224h61l-24 5 47-3-24 8-40 1 15-5-38-1zM123 237l44-3-15 7zm72 5 21-4-5 5-23 2z" fill="#f7c987"/>
+  </g>
+  <rect width="360" height="270" filter="url(#grain)" opacity=".4" style="mix-blend-mode:soft-light"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 304" fill="none">
+  <title>傍晚的灯塔</title>
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#fc9582"/><stop offset=".48" stop-color="#ffd594"/><stop offset=".82" stop-color="#ffeaae"/>
+    </linearGradient>
+    <linearGradient id="bay" x2=".1" y2="1">
+      <stop stop-color="#ffaf7f"/><stop offset=".45" stop-color="#cd7374"/><stop offset="1" stop-color="#706393"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".81" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="280" height="304" fill="url(#dusk)"/>
+  <circle cx="89" cy="132" r="57" fill="#fffbd2"/>
+  <path d="M0 72q15-17 35-12 24-18 44-4 18-7 33 2h29l-36 5H73l13 5-49 5 19 3-56 2Zm280 19-41-5 7-5q-32 6-42 14h-22l15 4-16 3h99zM0 129h29l10 5 39 3-19 2-59-1z" fill="#ffe1a3"/>
+  <path d="M17 93h71m-39 7h19m16-57h34m-6-4h23m85 84h45" stroke="#fff3bc" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0 163l13 2 16 7 29 3 21 9h67l26-18 108-12v44H0Z" fill="#f28b6c"/>
+  <path d="M0 179l32 4 35 9H0Zm280-35-21 4-30 13-30 3-16 6-23 2-24 12-18 5-11 5h173" fill="#b87383"/>
+  <path d="M0 192h280v112H0z" fill="url(#bay)"/>
+  <path d="m64 192 58 1-18 3 21 1-26 6 16 1-39 4 21 2-33 5 10 1 32-2-3 4-49 5 19 3-30 5 35-1-9 6 29 3-62 10 21 3-36 10 26-15-16-4 9-4-9-3 17-8-20-4 31-5-17-3 21-4-7-3 13-4-30-4 34-3-16-3 23-1Z" fill="#fff5b3"/>
+  <path d="M1 207h36m-21 9h33m50-6h43m-68 19h21m-51 26 32-6m-69-7h22m-12 24h18m54-45h29" stroke="#ffcd90" stroke-width="3" stroke-linecap="round"/>
+  <path d="M280 194l-49-6-18 10-17-2-30-5-21 18-28 6-4 6-14 4-3 19-12 4-14 14L0 286v18h280z" fill="#985064"/>
+  <path d="m143 212 22-28 31-11 26 5 12 7 46-3v122H10l27-31 25-13 14 2 11-12 22-4 5-18z" fill="#4e4269"/>
+  <path d="M280 182l-25-8-35 7-10-11-41 4-39 24-25 19 16 3 30-15 21-1 17-10 71 10 20-3" fill="#dc6c4f"/>
+  <path d="m110 226 13-14 29-14 19-3 16-6 48-3 15 3-67 7-21 9-20 3-22 20-13 21zM33 275l24-19 24-4-13 7z" fill="#ffb251"/>
+  <path d="M280 208l-26 6-7 10-25-13-26 9-11 19-17-6-15 4-17 22-33 12-9 9-22 3-17 21h225Z" fill="#272c50"/>
+  <path d="m151 265 11-22 16-3-14 5zm53-42 15-6-15 20 2-10-13 11zm-108 70 16-15 24-9-13 12-14 1z" fill="#74516b"/>
+  <g>
+    <path d="m179 83 22 1 13 97-49 2z" fill="#fff7db"/>
+    <path d="M198 84h7l12 98-24-1z" fill="#d39283"/>
+    <path d="M176 104h31l3 21-37 2Zm-6 45 43-2 3 19-49 2z" fill="#e34e3a"/>
+    <path d="M197 104h10l3 21-14 1zm-2 44 18-1 3 19-22 1z" fill="#af3842"/>
+    <path d="m173 78 35-1-3 9-28 1zM176 58l14-11 15 11z" fill="#282a44"/>
+    <path d="M180 58h21v17h-21z" fill="#ffe06e"/>
+    <path d="M180 76V59h21v17m-11-17v17m0-28V36m-20 43V69h41v10zm15 14v5m-4 35v6m-1 41v-7h6v7" stroke="#342e4b" stroke-width="3"/>
+    <path d="m215 182 1-15h29v16z" fill="#ffe5bb"/>
+    <path d="m210 168 7-11h24l9 11zm24 14v-8h5v8" fill="#8c3944"/>
+  </g>
+  <g stroke="#3a2e4a" stroke-width="2.8" stroke-linecap="round">
+    <path d="M24 40q12-2 21 7 2-9 12-14m19-6q10-3 16 4 5-9 14-8m-1 93q7-3 12 3 2-8 11-10M50 156q6-3 11 1 2-7 8-8"/>
+  </g>
+  <rect width="280" height="304" filter="url(#grain)" opacity=".5" style="mix-blend-mode:soft-light"/>
+</svg>

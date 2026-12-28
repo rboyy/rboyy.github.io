@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 152" fill="none">
+  <title>码头邮票</title>
+  <defs>
+    <mask id="edge">
+      <rect x="9" y="6" width="110" height="140" fill="white" stroke="black" stroke-width="6.3" stroke-dasharray=".1 9.9" stroke-linecap="round"/>
+    </mask>
+    <linearGradient id="card" x2="0" y2="1">
+      <stop stop-color="#ffe997"/><stop offset="1" stop-color="#ffb93f"/>
+    </linearGradient>
+  </defs>
+  <g mask="url(#edge)">
+    <path fill="#fff9e9" d="M0 0h120v152H0z"/>
+    <rect x="18" y="15" width="92" height="122" fill="url(#card)"/>
+    <rect x="21" y="18" width="86" height="116" stroke="#fff7d5" stroke-width="1.6"/>
+    <circle cx="64" cy="76" r="36" fill="#fff3c1"/>
+    <g stroke-linejoin="round" stroke-linecap="round" stroke="#3c2a32" stroke-width="2.3">
+      <path d="m47 81-14-36 8-3 11 20-2-23 8-1 5 17 4-25 9 1-3 28 8-16 8 3-12 35z" fill="#ffb237"/>
+      <path d="m49 86-9-29 7-2 9 16-1-22 9-1 2 23 6-17 7 2-3 18 7-12 6 2-9 21z" fill="#ffda52"/>
+      <path d="M39 70q26 10 50 0l-6 38q-17 6-38 0z" fill="#ea5036"/>
+      <path d="m51 77 4 30m9-28v29m13-31-4 30" stroke="#fff6df" stroke-width="5"/>
+      <path d="M42 114h45m-48 7h14m5 0h26" stroke="#a4472f" stroke-width="2"/>
+    </g>
+  </g>
+  <g stroke="#303551" stroke-width="2.4" opacity=".86" stroke-linecap="round" transform="rotate(-10 116 58)">
+    <circle cx="117" cy="54" r="27"/>
+    <circle cx="117" cy="54" r="21" stroke-width="1.3"/>
+    <path d="M145 47q9-8 22-4m-21 11q9-8 20-4m-22 12q11-8 21-5m-25 14q9-7 23-7"/>
+    <path d="M107 63q-1-8 9-1 1 6-7 6Zm0-12q12-2 15 13m-15-21q21 0 23 21" stroke-width="3.9"/>
+  </g>
+</svg>

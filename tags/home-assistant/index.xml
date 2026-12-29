@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Home Assistant | RBoy Blog</title><link>https://rboyy.github.io/tags/home-assistant/</link><description>Home Assistant · RBoy Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Tue, 29 Dec 2026 10:30:00 +0800</lastBuildDate><atom:link href="https://rboyy.github.io/tags/home-assistant/index.xml" rel="self" type="application/rss+xml"/><item><title>用 AI 折腾 Home Assistant 的 9 天</title><link>https://rboyy.github.io/posts/%E7%94%A8ai%E6%8A%98%E8%85%BEhome-assistant%E7%9A%849%E5%A4%A9/</link><guid isPermaLink="true">https://rboyy.github.io/posts/%E7%94%A8ai%E6%8A%98%E8%85%BEhome-assistant%E7%9A%849%E5%A4%A9/</guid><pubDate>Tue, 29 Dec 2026 10:30:00 +0800</pubDate><description>用 AI 折腾 Home Assistant 的 9 天，从米家迁移翻车到家电自己学习。</description><category>Home Assistant</category><category>AI</category><category>智能家居</category><content:encoded><![CDATA[<p>家里的 Home Assistant 跑在飞牛 NAS 的 Docker 里，v2026.11.3，地址 <code>192.168.2.3:8123</code>，配置名「我的家」。12 月 20 号之前，全屋自动化基本都在小米 14 的米家 App 里，共 45 条，其中 12 条自己就是禁用的。从那天起我把改 HA 的活交给 OpenBot 里的「Home Assistant 管家」，到 28 号，HA 里 43 条自动化，39 条开着。</p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/ede7d8b5e721a2edff88f3998e21c756.png">
+<img src="https://rboyy.github.io/media/remote/ede7d8b5e721a2edff88f3998e21c756.png" alt="43 条自动化列表" width="1280" height="1680"
+  loading="lazy" decoding="async"></a>
+</figure><h2 id="先把米家搬空">先把米家搬空
+</h2><p>第一步不是写新功能，是搬家。AI 把米家 45 条自动化的详情全抓下来，在 HA 里照着建了 22 条等效的 <code>mihome_*</code> 自动化，然后在米家 App 里把迁完的 25 条逐个关掉。45 条复核：迁完的 25 条全是关，保留启用 8 条，剩下 12 条本来禁用。</p>
+<p>不是手动点的。HA 有 REST 接口，<code>GET/POST /api/config/automation/config/&lt;id&gt;</code>，改完调一次 <code>automation/reload</code>。动手前先全量备份，出事把备份 JSON POST 回去再 reload 就是回滚。后面 9 天一直用这个办法。</p>
+<p>没迁的也记着：左右键同时长按这种组合键，米家是在云端识别的，HA 收不到，只能留米家；还有些是空壳，只有触发没有动作。</p>
+<p>顺手改了概览仪表盘。默认是 areas 自动生成，实体几乎没挂区域，打开基本空白。改成 <code>type: sections</code> 七个区块：环境、客厅、工作室、状态、电费、厨房卫生间、天气，全是内置卡片。</p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/5d8f86a0aa6bbefbdf50f5f2ca9d9b23.png">
+<img src="https://rboyy.github.io/media/remote/5d8f86a0aa6bbefbdf50f5f2ca9d9b23.png" alt="概览仪表盘" width="1280" height="1640"
+  loading="lazy" decoding="async"></a>
+</figure><h2 id="翻车一回家开门全屋灯灭了">翻车一：回家开门，全屋灯灭了
+</h2><p>12 月 21 号 15:22，我发了句「开门关灯干啥，优化一下」。</p>
+<p>查下来是门锁事件认反了。这把锁上报的组合里，（操作方式 2、位置 2）是门外指纹开锁，也就是回家；（15、1）是门内手动开锁，也就是从里面把门打开。AI 之前把 (2,2) 写成离家，于是离家场景一触发就关 12 盏灯加 10 个开关，连家人的主卧灯、卫生间灯、油烟机一起关。当天触发 3 次，13:10、13:46、15:21，第三次就是我回家开门。</p>
+<p>改法：离家场景停用。门锁只能知道「有人从里面把门开了」，分不清真离家还是开门拿快递，家里还有人在主卧、卫生间时全屋关灯一定误伤。回家场景的触发改成 (2,2)，动作照旧开玄关灯和客厅灯带。</p>
+<p>这把锁 9 天里只有三种事件组合，没有可靠的「全家离家」信号。想要自动离家，得上手机定位或人在家信号，现在的 tracker 都不靠谱。</p>
+<h2 id="翻车二半夜被加湿器吵了两次">翻车二：半夜被加湿器吵了两次
+</h2><p>12 月 22 号晚上做湿度联动：加湿器低于 38% 开、高于 46% 关，顺便切三档。初版每 5 分钟周期检查一次，空水箱就被反复打开。23:35 开，23:36 缺水事件触发，小爱语音加 Telegram 提醒；23:40 周期又开，23:40:17 又缺水，一晚上被提醒两次。</p>
+<p>后来删掉周期触发，加 15 分钟缺水保护，刚缺水过不自动重开。另外门开时湿度看客厅温湿度计，门关看加湿器自己，不然工作室一关门，客厅一干，加湿器能把工作室加到 82%。</p>
+<h2 id="翻车三我只想关提示音">翻车三：我只想关提示音
+</h2><p>12 月 23 号晚上我让它「把家里所有设备的提示音都关掉」。它把 HA 里两个提示音开关（加湿器、新风机）都关了，顺手把 8 条提醒自动化里的「解除小爱静音 + 语音播报」也删了。</p>
+<p>只能让它回滚，只关设备提示音，别的别动。后来 26 号建了条自动化 <code>mino_device_alarm_off</code>，每天 04:00 兜底，设备断电重连把提示音报成 on 就立刻关回去。新风机那个指示灯自动化也停了，不需要了。</p>
+<p>HA 能管的提示音就这两个，摄像头和小爱音箱自己的提示音没实体，只能在米家 App 里关。</p>
+<h2 id="让-ha-自己判断场景">让 HA 自己判断场景
+</h2><p>12 月 20 号建了 <code>mino_ai_scene</code>，用 HA 的 <code>ai_task</code>（背后是 Google 的模型），把全屋灯、门、电视状态拼成快照，让模型判断现在该是 sleep、work、relax、away 还是 none，置信度低于 0.7 不执行。</p>
+<p>一开始只由无线开关右键双击触发，9 天只上报过 1 次。22 号改成状态变化自动判断：门锁回家事件、工作室门开关（10 秒防抖）、电视 ping 开关（30 秒防抖），3 分钟冷却。一次判断实测约 2.4 秒。</p>
+<p>保护比判断复杂。自动触发的 away 永不执行，得手动双击确认；sleep 只允许 22 点到 7 点、电视离线、工作室灯全灭；AI 调用失败时，如果正好是 22 点到 7 点电视离线、工作室灯全灭，就按「这个时间关电视，多半准备睡觉」兜底判 sleep。主卧灯 27 号才加进来，只在 sleep 和 away 时顺带关，不主动开。</p>
+<h2 id="新风机整套里最值的一块">新风机：整套里最值的一块
+</h2><p>我觉得 9 天里最值的是新风机和 CO2 的联动。目标是 CO2 尽量压在 800 以下，睡觉时用新风量把客厅室温调到 18 到 20 度。</p>
+<p>睡眠不靠长按：0 点到 9 点是固定睡眠窗，或者 22 点后客厅电视 ping 变 off，我就当准备睡了。</p>
+<p>档位有坑。最低档是 preset 里的「睡眠」，不是一档。<code>fan.set_percentage</code> 的映射是：</p>
+<table>
+	<thead>
+			<tr>
+					<th>percentage</th>
+					<th>档位</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1–33</td>
+					<td>一档</td>
+			</tr>
+			<tr>
+					<td>34–66</td>
+					<td>二档</td>
+			</tr>
+			<tr>
+					<td>67–100</td>
+					<td>三档</td>
+			</tr>
+	</tbody>
+</table>
+<p>写 67 以为是二档，实际是三档。二档必须写 66。夜间最高只给二档，三档太吵；白天 CO2 到 1000 才三档。28 号又调了一次：回落从 760 改成 600 才回睡眠，800 到 1000 之间的滞回变宽，省得在阈值边上反复切档。客厅电视开着、CO2 超 900，则直接拉三档。</p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/a8f47520e9d0435917b77ac6bd8d57b6.png">
+<img src="https://rboyy.github.io/media/remote/a8f47520e9d0435917b77ac6bd8d57b6.png" alt="客厅 CO2 七天历史" width="1280" height="1640"
+  loading="lazy" decoding="async"></a>
+</figure><p>工作室门一关，新风机在房间里，声音吵、进风冷。所以加了锁存：关门先按 CO2 高风速降到 800 以下，然后记一个状态，之后不管 CO2 怎么变都不再升档，直到门重开复位。</p>
+<p>厨房油烟机开、工作室门开，新风强制三档。27 号发现开了油烟机没开新风：这条自动化条件里写了 <code>fan.state=on</code>，可当时风机是关的，条件不满足直接跳过。去掉条件，动作改成先 <code>fan.turn_on</code> 再设 100%。油烟机还有个坑：ON 时状态恒为 Busy，关机走 Delay 约 1 分钟才真 off，所以三档会多留一分钟。</p>
+<h2 id="热水器学会看我几点洗澡">热水器：学会看我几点洗澡
+</h2><p>家里热水器 10 多年了，只有个智能插座，没功率和温度传感器。原来定时在米家：每天 04:00–05:00、16:00–17:00。我说会删掉米家定时，全部交给 HA，先改成 06:30–07:30。</p>
+<p>22 号我说「写一个动态优化的预测烧水时间，以后起床变化不用再调」。办法是拿卫生间灯当洗澡信号：灯亮超过 8 分钟、时间在 05:00 到 10:30 之间算一次晨间洗澡，记下开始时间，保留最近 7 条样本，中位数往前推 60 分钟就是开烧时间。种子 7 条中位 07:13，于是 06:15 开烧，烧 60 分钟。</p>
+<p>不如人意的地方也有：卫生间灯不等于我洗澡，家人早上长用卫生间会混进来；只能提前不能推后，某天起得早只能烧一半；HA 重启会打断 60 分钟的延时，所以留了 75 分钟超时断电兜底。</p>
+<h2 id="天亮关灯和卫生间的灯">天亮关灯，和卫生间的灯
+</h2><p>天亮自动关灯，要求是别让白天的灯一直亮着。能用上的数值照度只有卫生间旁那个领普 ES5。初版 60lx 持续 30 分钟，拿 10 天历史数据一模拟，阴天可能整个上午都达不到，拖到 10 点以后。改成 50lx 持续 20 分钟，同时要求太阳高度角大于 6 度、卫生间灯是关的（保证读的是自然光），只在中午 12 点前、每天触发一次。10 天模拟触发时间中位 08:58，最早 08:38，最晚 09:29。</p>
+<p>卫生间灯「一直不关」是另一个问题：人在里面时 ES5 有时一直报有人，最长一次 68 分钟。根因在 ES5 的无人判定约 15 秒，MIoT 规格里这个参数不可读写，只能去米家 App 改。HA 这边补了两条：灯亮 1 分钟 ES5 报无人就关，再加 20 分钟无条件关。</p>
+<p>我还问过人走关灯能不能更快，翻了 36 小时记录，ES5 判无人到灯灭中位 0.26 秒，HA 这边压不动，瓶颈就是那 15 秒。米家里能改，评测说最短 3 秒，可以先试 5 秒，但站定不动容易误关，先没动。</p>
+<h2 id="电费">电费
+</h2><p>国家电网的电费走开源项目 sgcc-power，Go 单二进制，短信验证码登录，不需要大模型 key，也不用浏览器容器，跑在 NAS 的 8099 端口。没选 ARC-MX 那套，因为它要国网密码加多模态 LLM key 加 Playwright 容器，NAS 内存本来就紧。</p>
+<p>账单实测：不是峰谷分时，是居民阶梯电价。表计每天有峰、平、谷三段电量，但只作计量记录，不参与计费。一档 0.51 元一度，二档 0.56，年度累计门槛 2040 度，2025 年 8 月、2026 年 10 月跨的档，逐月电费拆开分毫不差。</p>
+<p>这项目有个字段坑：<code>/api/state</code> 里的 <code>month_pq</code> 其实是上月结算电量，不是本月。本月用电从每日数据按当月累加，数据还 T+2。</p>
+<p>23 号晚上 HA 里 7 个电费传感器全 404，查出来是推送脚本的长期令牌失效。与其修脚本，干脆改成 HA 原生 REST 集成，每 300 秒拉一次 sgcc-power，7 个 sensor 自己有了历史数据，再把 entity_id 改回 <code>sensor.sgcc_*</code>，仪表盘和历史曲线都接上了。修好时读到余额 334.28 元，本月已产生电费 118.16 元。</p>
+<h2 id="电视折腾最久也最没结果">电视：折腾最久，也最没结果
+</h2><p>客厅是台 TCL 安卓电视，Amlogic t982，Android 11，IP 192.168.2.4。先接了官方 androidtv 集成，ADB 要授权，电视弹窗点「始终允许」，之后 HA 用自己的固定密钥，重载集成没再要过授权。</p>
+<p>后来我又选了第二条路：装 Google 的 <code>androidtv_remote</code>，走 6466 端口配对，替掉 ADB 轮询。结果是系统里没这个服务包，APK 下了，装上被 TCL 的安装验证器拦，<code>pm install</code>、<code>--skip-verification</code>、改 settings、appops 全试了，非 root 绕不过。在电视界面手动装上，配对也成功，5 秒后电视自己崩了，日志里是 <code>NullPointerException</code>，根因是系统远程服务白名单里没这个包，只有 root 能改。</p>
+<p>这台 TCL 不 root，androidtv_remote 走不通。现实组合是 ADB 当辅助、ping 判电视在不在线、米家红外保底控开关。</p>
+<p>顺手查了电视卡顿：2G 内存用 96%，可用只剩 371MB，1G swap 用了 372M，第三方视频 App 一开就爆。能做的只有少开、看完退干净、每晚自动重启。</p>
+<p>电视和漫步者音箱联动慢，一开始以为自动化慢。实测不是：HA 的 ping 集成固定 30 秒轮询一次，开关电视最长等半分钟。后来加了 command_line 的快速 ping 传感器，5 秒扫描，再改成 2 秒，命令里连 ping 两次防丢包，关的时候立即关、不加防抖。</p>
+<p>压到后面发现剩下的延迟在电视自己：两次测试里电视从断网到重新联网都隔了 19 秒，HA 这边没有更早的信号。再快只能从电视的快速开机，或者让音箱常通电里选。</p>
+<h2 id="几个不性感的坑">几个不性感的坑
+</h2><ol>
+<li>REST POST 自动化配置后，一定跟 <code>POST /api/services/automation/reload</code>，不然线上还是旧的。</li>
+<li>HA 重启会伪触发。12 月 23 号 20:45 重启，event 实体恢复旧状态时把 <code>sleep_routine</code> 触发了一次，它没任何 condition，直接把工作室三盏灯关了，我一开始还以为是 AI 场景判断错了。给条件加 <code>from_state</code> 不是 unknown/unavailable 的守卫。</li>
+<li><code>configuration.yaml</code> 里加 template select，<code>options</code> 必须写成模板字符串，写 YAML 列表报错；改完 <code>homeassistant.reload_all</code> 不加载，必须 <code>homeassistant.restart</code>；用 Python 找 <code>template:</code> 块别用 <code>index</code>，会误匹配 <code>rest:</code> 的 <code>value_template:</code>，我真把 rest 集成弄坏过 1 分钟。</li>
+<li>自动化命名统一成「区域｜作用」，50 条理顺成 38 条，把同一设备被拆散的 9 组合并成多触发器加 choose 分支，删了 12 条。到 28 号全屋 43 条自动化，39 条开着。</li>
+</ol>
+<h2 id="剩下的">剩下的
+</h2><p>AI 写 HA 自动化很快，真正花时间的是查数据、对语义：门锁事件哪两个数字是回家、湿度传感器读的是客厅还是工作室、电表字段哪一个是上月。这些错了，自动化写得再漂亮也是半夜关你灯的代码。</p>
+<p>现在最缺的还是一个可靠的「人到底在不在家」信号。至于起床时间，以后随便变，烧水自己跟着走。</p>
+]]></content:encoded></item></channel></rss>

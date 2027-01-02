@@ -1,4 +1,25 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>RBoy Blog</title><link>https://rboyy.github.io/</link><description>瑞Boy的个人Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Tue, 29 Dec 2026 10:30:00 +0800</lastBuildDate><atom:link href="https://rboyy.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>用 AI 折腾 Home Assistant 的 9 天</title><link>https://rboyy.github.io/posts/%E7%94%A8ai%E6%8A%98%E8%85%BEhome-assistant%E7%9A%849%E5%A4%A9/</link><guid isPermaLink="true">https://rboyy.github.io/posts/%E7%94%A8ai%E6%8A%98%E8%85%BEhome-assistant%E7%9A%849%E5%A4%A9/</guid><pubDate>Tue, 29 Dec 2026 10:30:00 +0800</pubDate><description>用 AI 折腾 Home Assistant 的 9 天，从米家迁移翻车到家电自己学习。</description><category>Home Assistant</category><category>AI</category><category>智能家居</category><content:encoded><![CDATA[<p>家里的 Home Assistant 跑在飞牛 NAS 的 Docker 里，v2026.11.3，地址 <code>192.168.2.3:8123</code>，配置名「我的家」。12 月 20 号之前，全屋自动化基本都在小米 14 的米家 App 里，共 45 条，其中 12 条自己就是禁用的。从那天起我把改 HA 的活交给 OpenBot 里的「Home Assistant 管家」，到 28 号，HA 里 43 条自动化，39 条开着。</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>RBoy Blog</title><link>https://rboyy.github.io/</link><description>瑞Boy的个人Blog</description><generator>Hugo</generator><language>zh-cn</language><copyright>©2026 RBoy Blog</copyright><lastBuildDate>Sat, 02 Jan 2027 15:10:00 +0800</lastBuildDate><atom:link href="https://rboyy.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>阿里小号：64位版！！！</title><link>https://rboyy.github.io/posts/%E9%98%BF%E9%87%8C%E5%B0%8F%E5%8F%B7%E6%97%A9%E5%B0%B1%E6%9C%8964%E4%BD%8D%E7%89%88%E4%BA%86/</link><guid isPermaLink="true">https://rboyy.github.io/posts/%E9%98%BF%E9%87%8C%E5%B0%8F%E5%8F%B7%E6%97%A9%E5%B0%B1%E6%9C%8964%E4%BD%8D%E7%89%88%E4%BA%86/</guid><pubDate>Sat, 02 Jan 2027 15:10:00 +0800</pubDate><description>阿里小号老版本只有 32 位，装不上纯 64 位系统。折腾半天改包没成，最后让 AI 一查，官方 2.9.18 本来就是 64 位版。</description><category>Android</category><category>AI</category><category>阿里小号</category><content:encoded><![CDATA[<p>阿里小号老版本 2.9.12（包名 <code>com.alicom.smartdail</code>）只带了 32 位的 so（安卓应用的底层库文件），在纯 64 位 Android 上装不上，会报 <code>INSTALL_FAILED_NO_MATCHING_ABIS</code>，意思是安装包和手机架构对不上。我手机上的 <code>ro.product.cpu.abilist</code> 只列了 <code>arm64-v8a</code>；这行系统配置表示手机支持哪些 CPU 架构，而我手机只支持纯 64 位。</p>
+<p>我先自己折腾 64 位移植，试了网上流传的重写版和移植版。它们改包名，用 <code>libtinydroid32</code> 模拟 32 位安全组件；能装上，但用不了。重签名之后淘宝登录 SDK 报 <code>client signature verify fail</code>，安全组件也频繁崩溃，直接登录也提示登录异常。折腾了半天，没弄成。</p>
+<p>最后让 AI 去查，AI 找到了官方版本。阿里 2025 年 5 月发了 2.9.18，本身就是纯 <code>arm64-v8a</code> 的 64 位包，签名证书还是官方的 <code>CN=WuQingMing, OU=AliCom, O=Alibaba</code>，验签通过。装上之后，淘宝授权登录和直接登录都正常。</p>
+
+
+
+
+<figure class="figure">
+  <a class="media-frame" href="https://rboyy.github.io/media/remote/4136eec893334f417bfaea9c0fa434cb.png">
+<img src="https://rboyy.github.io/media/remote/4136eec893334f417bfaea9c0fa434cb.png" alt="阿里小号 2.9.18 装到小米 14 并登录成功" width="1200" height="2670"
+  loading="lazy" decoding="async"></a>
+</figure><p>这个 64 位版确实难找。我下的是第三方下载站的文件，不是阿里官网，下面是 AI 核对过的信息：</p>
+<ul>
+<li>文件 26,784,650 字节</li>
+<li>MD5 <code>b4d2c351ba40cd198e4d4c83c4b791e3</code></li>
+<li>SHA-256 <code>3523479377693cdc2506c4d3eb7c6879e98dd4678f8843e0466771a10fbb1b3f</code></li>
+<li>签名证书 SHA-256 <code>f9fb6111c7197422814e990beeca10e651d86ad7e6fd9962a6ec1d173134708e</code></li>
+</ul>
+<p>下载页：https://www.qt6.com/XiaZai/210549.html 、http://tdxz.net/azrj/5629.html</p>
+<p>说点题外话。阿里做的事，初心看得出来，确实有益于老百姓。但有些事，被某些力量管着管着就变了味，大企业也身不由己。阿里小号要停不停，来回拉扯，确实烦人。这次 64 位版这么难找，要是真没有，就只能用备用机装了。</p>
+<p>总结：遇到装不上的老应用，先让 AI 查一下官方有没有出 64 位版，再让 AI 核对签名证书和校验值。别一上来就自己改包，容易白折腾。</p>
+]]></content:encoded></item><item><title>用 AI 折腾 Home Assistant 的 9 天</title><link>https://rboyy.github.io/posts/%E7%94%A8ai%E6%8A%98%E8%85%BEhome-assistant%E7%9A%849%E5%A4%A9/</link><guid isPermaLink="true">https://rboyy.github.io/posts/%E7%94%A8ai%E6%8A%98%E8%85%BEhome-assistant%E7%9A%849%E5%A4%A9/</guid><pubDate>Tue, 29 Dec 2026 10:30:00 +0800</pubDate><description>用 AI 折腾 Home Assistant 的 9 天，从米家迁移翻车到家电自己学习。</description><category>Home Assistant</category><category>AI</category><category>智能家居</category><content:encoded><![CDATA[<p>家里的 Home Assistant 跑在飞牛 NAS 的 Docker 里，v2026.11.3，地址 <code>192.168.2.3:8123</code>，配置名「我的家」。12 月 20 号之前，全屋自动化基本都在小米 14 的米家 App 里，共 45 条，其中 12 条自己就是禁用的。从那天起我把改 HA 的活交给 OpenBot 里的「Home Assistant 管家」，到 28 号，HA 里 43 条自动化，39 条开着。</p>
 
 
 
